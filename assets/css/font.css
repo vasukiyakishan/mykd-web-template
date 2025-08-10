@@ -1,0 +1,117 @@
+/* Inter */
+@font-face {
+  font-family: "Inter";
+  src: url("../assets/fonts/Inter,Lato,Poppins,Roboto_Mono,Zilla_Slab/Inter-Regular.woff2")
+      format("woff2"),
+    url("../assets/fonts/Inter,Lato,Poppins,Roboto_Mono,Zilla_Slab/Inter-Regular.woff")
+      format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("../assets/fonts/Inter,Lato,Poppins,Roboto_Mono,Zilla_Slab/Inter-Bold.woff2")
+      format("woff2"),
+    url("../assets/fonts/Inter,Lato,Poppins,Roboto_Mono,Zilla_Slab/Inter-Bold.woff")
+      format("woff");
+  font-weight: bold;
+  font-style: normal;
+}
+
+/* Lato */
+@font-face {
+  font-family: "Lato";
+  src: url("../assets/fonts/Inter,Lato,Poppins,Roboto_Mono,Zilla_Slab/Lato-Regular.woff2")
+      format("woff2"),
+    url("../assets/fonts/Inter,Lato,Poppins,Roboto_Mono,Zilla_Slab/Lato-Regular.woff")
+      format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Lato";
+  src: url("../assets/fonts/Inter,Lato,Poppins,Roboto_Mono,Zilla_Slab/Lato-Bold.woff2")
+      format("woff2"),
+    url("../assets/fonts/Inter,Lato,Poppins,Roboto_Mono,Zilla_Slab/Lato-Bold.woff")
+      format("woff");
+  font-weight: bold;
+  font-style: normal;
+}
+
+/* Poppins */
+@font-face {
+  font-family: "Poppins";
+  src: url("../assets/fonts/Inter,Lato,Poppins,Roboto_Mono,Zilla_Slab/Poppins-Regular.woff2")
+      format("woff2"),
+    url("../assets/fonts/Inter,Lato,Poppins,Roboto_Mono,Zilla_Slab/Poppins-Regular.woff")
+      format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Poppins-2";
+  src: url("../assets/fonts/Inter,Lato,Poppins,Roboto_Mono,Zilla_Slab/Poppins-Regular.ttf")
+      format("woff2"),
+    url("../assets/fonts/Inter,Lato,Poppins,Roboto_Mono,Zilla_Slab/Poppins-Bold.woff")
+      format("woff");
+  font-weight: bold;
+  font-style: normal;
+}
+
+/* Roboto Mono */
+@font-face {
+  font-family: "Roboto Mono";
+  src: url("../assets/fonts/Inter,Lato,Poppins,Roboto_Mono,Zilla_Slab/RobotoMono-Regular.woff2")
+      format("woff2"),
+    url("../assets/fonts/Inter,Lato,Poppins,Roboto_Mono,Zilla_Slab/RobotoMono-Regular.woff")
+      format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Roboto Mono";
+  src: url("../assets/fonts/Inter,Lato,Poppins,Roboto_Mono,Zilla_Slab/RobotoMono-Bold.woff2")
+      format("woff2"),
+    url("../assets/fonts/Inter,Lato,Poppins,Roboto_Mono,Zilla_Slab/RobotoMono-Bold.woff")
+      format("woff");
+  font-weight: bold;
+  font-style: normal;
+}
+
+/* Zilla Slab */
+@font-face {
+  font-family: "Zilla Slab";
+  src: url("../assets/fonts/Inter,Lato,Poppins,Roboto_Mono,Zilla_Slab/ZillaSlab-Regular.woff2")
+      format("woff2"),
+    url("../assets/fonts/Inter,Lato,Poppins,Roboto_Mono,Zilla_Slab/ZillaSlab-Regular.woff")
+      format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Barlow";
+  src: url("../fonts/Barlow/OFL.txt") format("woff2"),
+    url("../fonts/Barlow/Barlow-Bold.ttf") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Berlin Sans FB Demi Bold";
+  src: url("https://db.onlinewebfonts.com/t/b6539b6d3432c623d8d4f9cc2a29589e.eot");
+  src: url("https://db.onlinewebfonts.com/t/b6539b6d3432c623d8d4f9cc2a29589e.eot?#iefix")
+      format("embedded-opentype"),
+    url("https://db.onlinewebfonts.com/t/b6539b6d3432c623d8d4f9cc2a29589e.woff2")
+      format("woff2"),
+    url("https://db.onlinewebfonts.com/t/b6539b6d3432c623d8d4f9cc2a29589e.woff")
+      format("woff"),
+    url("https://db.onlinewebfonts.com/t/b6539b6d3432c623d8d4f9cc2a29589e.ttf")
+      format("truetype"),
+    url("https://db.onlinewebfonts.com/t/b6539b6d3432c623d8d4f9cc2a29589e.svg#Berlin Sans FB Demi Bold")
+      format("svg");
+}
